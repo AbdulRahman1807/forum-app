@@ -1,0 +1,166 @@
+:root {
+    --bg-1: #000000;
+    --bg-2: #0a0a0a;
+    --bg-3: #141414;
+
+    --card-bg: #0e0e0e;
+    --card-border: #ffffff;
+
+    --text: #ffffff;
+
+    --input-bg: #111111;
+    --input-text: #ffffff;
+
+    --btn-bg: #ffffff;
+    --btn-text: #000000;
+
+    font-family: monospace;
+    --btn-hover: #e6e6e6;
+
+
+    --login-bg: #111111;
+    --login-label: #c9c9c9;
+
+    --shadow: rgba(0, 0, 0, 0.6);
+}
+.logo-text {
+    position: absolute;
+    top: 30px;
+    left: 40px;
+    font-size: 1.5em;
+    font-weight: bold;
+    font-size: 40px;
+    letter-spacing: 10px;
+    color: var(--color-accent);
+    text-shadow: 0 0 6px var(--color-accent), 0 0 10px var(--color-accent);
+}
+body{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    font-family: monospace;
+    display: flex;
+    border: 1px solid #ffffff; 
+    box-shadow: 0 0 6px #ffffff;
+    background: linear-gradient(to bottom, var(--bg-1), var(--bg-2), var(--bg-3));
+    color: var(--text);
+}
+
+.main{
+    width: 450px;
+    height: 500px;
+    background: var(--card-bg);
+    border: 0.01px solid var(--card-border);
+    overflow: hidden;
+    border-radius: 30px;
+    box-shadow: 5px 20px 50px var(--shadow);
+}
+
+#chk{
+    display: none;
+}
+
+.signup{
+    position: relative;
+    width: 100%;
+    height: 100%;
+}
+
+label{
+    color: var(--text);
+    font-size: 2.3em;
+    justify-content: center;
+    display: flex;
+    margin: 60px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 1s ease-in-out;
+    margin-bottom: 20px;
+    
+}
+
+input{
+    width: 70%;
+    height: 20px;
+    background-color: var(--input-bg);
+    color: var(--input-text);
+    display: flex;
+    justify-content: center;
+    margin: 20px auto;
+    border: none;
+    border-radius: 10px;
+    padding: 10px;
+}
+input:focus {
+    outline: none; 
+    border: 1px solid #ffffff; 
+    box-shadow: 0 0 6px #fff, 0 0 10px #fff; 
+    transition: 0.3s ease-in;
+}
+button{
+    width: 60%;
+    height: 40px;
+    margin: 10px auto;
+    justify-content: center;
+    display: block;
+    background: var(--btn-bg);
+    color: var(--btn-text);
+    font-size: 1em;
+    font-weight: bold;
+    margin-top: 20px;
+    outline: none;
+    border: none;
+    border-radius: 5px;
+    transition: 0.2s ease-in;
+    cursor: pointer;
+    white-space: nowrap; 
+}
+
+button:hover{
+    background: var(--btn-hover);
+}
+
+.login{
+    height: 460px;
+    background: var(--login-bg);
+    border-radius: 60% / 10%;
+    transform: translateY(-180px);
+    transition: 0.7s ease-in-out;
+}
+
+.login label{
+    color: var(--text);
+    transform: scale(0.4);
+}
+#chk:checked ~ .login{
+    transform: translateY(-520px);
+}
+#chk:checked ~ .login label{
+    transform: scale(1);
+}
+#chk:checked ~ .signup label{
+    transform: scale(0.4);
+}
+.message {
+    width: 60%;
+    margin: 10px auto;
+    padding: 10px 15px;
+    text-align: center;
+    background-color: #222;
+    border-radius: 5px;
+    font-weight: bold;
+    margin-top: 20px;
+}
+
+.message.success {
+    color: #ffffff;
+    box-shadow: 0 0 5px #0f0;
+}
+
+.message.error {
+    color: #fff; 
+    box-shadow: 0 0 5px #f00;
+}
